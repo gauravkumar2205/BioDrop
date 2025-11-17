@@ -1,0 +1,11 @@
+{
+  "name": "Gaurav Kumar",
+  "type": "personal",
+  "bio": "Aspiring React Developer | Open-Source Contributor | Passionate about JS & Next.js",
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/gauravkumar2205"
+    }
+  ]
+}
